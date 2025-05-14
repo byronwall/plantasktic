@@ -31,11 +31,11 @@ type EditableMetadataValueProps = {
   id: string;
 };
 
-export const EditableMetadataValue = ({
+export function EditableMetadataValue({
   metadataKey,
   value,
   id,
-}: EditableMetadataValueProps) => {
+}: EditableMetadataValueProps) {
   const [isEditing, setIsEditing] = useState(false);
 
   const form = useForm<EditMetadataFormData>({
@@ -126,4 +126,4 @@ export const EditableMetadataValue = ({
       </Dialog>
     </>
   );
-};
+}
